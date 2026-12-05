@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BlogSpace | My Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">BlogSpace.</h2>
+
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#login">Login</a>
+                <a href="#register">Register</a>
+                <a href="#dashboard">Dashboard</a>
+                <a href="#create">Create Blog</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HOME PAGE -->
+        <section id="home" class="page">
+            <div class="hero">
+                <h1>Share Your Stories With The World</h1>
+                <p>Discover ideas, explore stories and express yourself.</p>
+                <a href="#create" class="btn">Write a Blog</a>
+            </div>
+
+            <h2 class="section-title">Latest Blogs</h2>
+            <div id="blog-list" class="blog-container"></div>
+        </section>
+
+        <!-- LOGIN PAGE -->
+        <section id="login" class="page form-page">
+            <form id="login-form" class="form-box">
+                <h2>Welcome Back!</h2>
+                <p>Login to your account</p>
+
+                <input type="email" id="login-email"
+                       placeholder="Email Address" required>
+
+                <input type="password" id="login-password"
+                       placeholder="Password" required>
+
+                <button type="submit" class="btn">Login</button>
+
+                <p>Don't have an account?
+                    <a href="#register">Register</a>
+                </p>
+            </form>
+        </section>
+
+        <!-- REGISTER PAGE -->
+        <section id="register" class="page form-page">
+            <form id="register-form" class="form-box">
+                <h2>Create Account</h2>
+                <p>Join our blogging community</p>
+
+                <input type="text" id="reg-name"
+                       placeholder="Full Name" required>
+
+                <input type="email" id="reg-email"
+                       placeholder="Email Address" required>
+
+                <input type="password" id="reg-password"
+                       placeholder="Create Password" required>
+
+                <button type="submit" class="btn">Register</button>
+
+                <p>Already have an account?
+                    <a href="#login">Login</a>
+                </p>
+            </form>
+        </section>
+
+        <!-- DASHBOARD PAGE -->
+        <section id="dashboard" class="page">
+            <div class="dashboard-box">
+                <h1>My Dashboard</h1>
+                <p id="user-welcome">Welcome, Guest!</p>
+
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <h2 id="total-blogs">0</h2>
+                        <p>Total Blogs</p>
+                    </div>
+                </div>
+
+                <a href="#create" class="btn">Create New Blog</a>
+                <h2 class="section-title">My Posts</h2>
+                <div id="my-blogs" class="blog-container"></div>
+            </div>
+        </section>
+
+        <!-- CREATE BLOG PAGE -->
+        <section id="create" class="page form-page">
+            <form id="blog-form" class="form-box">
+                <h2>Create Your Blog</h2>
+                <p>Share your thoughts with everyone.</p>
+
+                <input type="text" id="blog-title"
+                       placeholder="Blog Title" required>
+
+                <input type="text" id="blog-author"
+                       placeholder="Author Name" required>
+
+                <input type="url" id="blog-image"
+                       placeholder="Image URL (optional)">
+
+                <textarea id="blog-content"
+                          placeholder="Write your blog content..."
+                          rows="7" required></textarea>
+
+                <button type="submit" class="btn">
+                    Publish Blog
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 BlogSpace. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
